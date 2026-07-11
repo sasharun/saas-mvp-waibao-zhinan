@@ -4,9 +4,10 @@
 > 报价锚点、玩家横评、合同陷阱、签字前自查清单，全部可直接抄。
 
 <p>
+  <a href="https://github.com/sasharun/saas-mvp-waibao-zhinan"><img src="https://img.shields.io/github/stars/sasharun/saas-mvp-waibao-zhinan?style=social" alt="stars"></a>
   <img src="https://img.shields.io/badge/PRs-welcome-brightgreen" alt="PRs welcome">
   <img src="https://img.shields.io/badge/License-CC0-lightgrey" alt="License CC0">
-  <img src="https://img.shields.io/badge/last%20update-2026--06-blue" alt="last update 2026-06">
+  <img src="https://img.shields.io/badge/last%20update-2026--07-blue" alt="last update 2026-06">
 </p>
 
 ---
@@ -19,6 +20,15 @@
 
 ---
 
+## 一句话决策
+
+- 验证想法、6–8 周要能演示 → 做 **MVP**，砍范围  
+- 要订阅计费、权限、多租户 → 按 **SaaS** 报价，别用 MVP 价硬上  
+- 对方报价**不附范围拆解** → 直接换人谈  
+- 含 AI/Agent → 另加评估集与数据边界，见 [ai-agent 指南](https://github.com/sasharun/ai-agent-luodi-shizhan)
+
+---
+
 ## 目录
 
 - [一、先分清你要的是 MVP 还是 SaaS](#一先分清你要的是-mvp-还是-saas)
@@ -28,6 +38,7 @@
 - [五、甲方最容易踩的 5 个坑（合同雷区）](#五甲方最容易踩的-5-个坑合同雷区)
 - [六、签字前自查清单（可打印）](#六签字前自查清单可打印)
 - [七、决策树：3 分钟选对外包类型](#七决策树3-分钟选对外包类型)
+- [补充资源包](#补充资源包)
 - [数据来源](#数据来源)
 - [贡献](#贡献)
 - [License](#license)
@@ -235,6 +246,32 @@ Cursor、GitHub Copilot 这类 AI 编程工具，让一个熟练工程师的产�
 └─ 1–10万 + 要可验证落地+现代栈   → 找一个能直接对话工程师、
                                     代码归你、不锁平台的团队
 ```
+
+---
+
+## 补充资源包
+
+姊妹文：
+- [AI Agent / RAG 落地实战](https://github.com/sasharun/ai-agent-luodi-shizhan) — 选型、RAG、Eval、报价
+- 若你其实要的是**外贸/工厂站**而不是 SaaS：看 [nextjs-export-starter](https://github.com/sasharun/nextjs-export-starter)
+
+
+
+### 官方 / 稳定资源
+
+- [OWASP ASVS](https://owasp.org/www-project-application-security-verification-standard/) — SaaS 涉及登录、权限、计费、文件上传时，建议把关键项写进验收。
+- [W3C WCAG Quick Reference](https://www.w3.org/WAI/WCAG22/quickref/) — B 端产品、海外产品或政企客户项目，建议提前纳入可访问性要求。
+- [OpenAI Agents SDK](https://openai.github.io/openai-agents-python/) — 如果外包范围包含 AI Agent，先用官方文档确认“工具调用 / Guardrails / tracing / session”这些边界。
+- [Google SEO Starter Guide](https://developers.google.com/search/docs/fundamentals/seo-starter-guide) — SaaS 官网、文档站和帮助中心也要按基础 SEO 验收。
+
+### 可复制模板
+
+| 模板 | 直接复制的字段 |
+|---|---|
+| MVP 范围表 | 用户、核心任务、必须功能、明确不做、成功指标、测试样本、上线日期、预算上限 |
+| SaaS 模块表 | 账号/权限、计费、订阅、后台、通知、审计日志、数据导出、监控、客服入口 |
+| 报价拆分表 | 模块、页面、接口、第三方服务、设计、测试、部署、文档、维护期、付款节点 |
+| 验收用例表 | 场景、前置条件、操作步骤、期望结果、异常情况、负责人、状态、备注 |
 
 ---
 
