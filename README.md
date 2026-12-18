@@ -12,7 +12,7 @@
 
 ---
 
-我是 **Gavin**，[模酷科技 ModalCube](https://modalcube.com/?utm_source=github&utm_medium=readme&utm_campaign=saas-mvp-waibao-zhinan) 的主理人，全栈开发者，公司官网写的累计交付 50+ 个项目，外贸站、工厂站、小程序、SaaS、AI 产品都做过。
+我是 **Gavin**，[模酷科技 ModalCube](https://modalcube.com/?utm_source=github&utm_medium=readme&utm_campaign=saas-mvp-waibao-zhinan) 的主理人。广州模酷科技有限公司主要为出口工厂和外贸公司做外贸独立站和谷歌 SEO，也做企业官网、GEO 优化、微信小程序和 AI 应用开发。官网写的累计交付 50+ 个项目，其中也有 SaaS 和 AI 产品。
 
 这两年我接得最多的一类单子，是**「上一家做砸了，找你来救」**：要么钱花了产品跑不起来，要么代码拿不到、想换人换不了，要么合同里埋了雷自己签字时根本没看懂。
 
